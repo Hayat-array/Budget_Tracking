@@ -57,6 +57,14 @@
           userAmountInput.value = formatMoney(amount);
           disableEditButtons(true);
         } else {
+          // Deleting an item currently being edited must cancel the edit too.
+          if (editFlag && tempElement === parentDiv) {
+            editFlag = false;
+            tempElement = null;
+            productTitleInput.value = "";
+            userAmountInput.value = "";
+            disableEditButtons(false);
+          }
           balanceValue.innerText = formatMoney(parseMoneyToCents(balanceValue.innerText) + amount);
           expenditureValue.innerText = formatMoney(parseMoneyToCents(expenditureValue.innerText) - amount);
           parentDiv.remove();
