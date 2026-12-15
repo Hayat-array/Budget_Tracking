@@ -4,6 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Budget Tracker</title>
+    <meta name="description" content="Track your budget, expenses, and remaining balance." />
+    <link rel="icon" href="/public/logo.png" />
     <script src="https://cdn.tailwindcss.com"></script>
 
     <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet" />
@@ -11,7 +13,7 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
     />
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/style.css">
   </head>
   <body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
     <div class="container max-w-4xl mx-auto w-full">
@@ -22,6 +24,7 @@
             <div class="w-full md:w-1/2 lg:w-5/12 px-2 mb-5">
               <div class="box box1 bg-white p-6 rounded-lg shadow-lg">
                 <h4 class="font-bold text-xl mb-4 text-gray-800">Budget</h4>
+                <label for="total-amount" class="block text-sm text-gray-600 mb-2">Budget amount</label>
                 <div class="input-group flex items-center border border-gray-300 rounded-lg overflow-hidden mb-3">
                   <input type="number" min="0" step="0.01" id="total-amount" class="form-input flex-1 p-3 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded-l-lg" placeholder="Enter Your Budget">
                 </div>
@@ -39,9 +42,11 @@
             <div class="w-full md:w-1/2 lg:w-5/12 px-2 mb-5">
               <div class="box bg-white p-6 rounded-lg shadow-lg">
                 <h4 class="font-bold text-xl mb-4 text-gray-800">Expenses</h4>
+                <label for="product-title" class="block text-sm text-gray-600 mb-2">Expense name</label>
                 <div class="input-group flex items-center border border-gray-300 rounded-lg overflow-hidden mb-3">
                   <input id="product-title" class="form-input flex-1 p-3 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded-lg" type="text" placeholder="Travel, Food, etc.">
                 </div>
+                <label for="user-amount" class="block text-sm text-gray-600 mb-2">Expense amount</label>
                 <div class="input-group flex items-center border border-gray-300 rounded-lg overflow-hidden mb-3">
                   <input id="user-amount" class="form-input flex-1 p-3 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded-lg" type="number" min="0" step="0.01" placeholder="Enter Cost of Product">
                 </div>
@@ -50,7 +55,6 @@
                   <button id="check-amount" type="button" class="btn bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded-lg transition duration-300">Check Amount</button>
                 </div>
               </div>
-            </div>
             </div>
             <!-- Summary Display -->
             <div class="w-full px-2 mb-5">
@@ -89,8 +93,7 @@
         </div>
       </div>
     </div>
-    </div>
-    <script src="money.js"></script>
-    <script src="script.js"></script>
+    <script src="/money.js"></script>
+    <script src="/script.js"></script>
   </body>
 </html>
